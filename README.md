@@ -2,13 +2,19 @@
 
 A visual drag-and-drop interface for designing AI agent workflows, built with React Flow v12, Zustand, Tailwind CSS, and Vite.
 
-## Quick Start (Clone and Run)
+## Quick Start
 
-### Prerequisites
-- **Git** - [Install](https://git-scm.com/downloads)
-- **Node.js v18+** - [Install](https://nodejs.org/)
+### Option A: Browser Only (No Install Required)
 
-### Setup
+Click the button below to open the project in GitHub Codespaces. Nothing to install — runs entirely in your browser.
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/reedrich12/homobonus-pilate-cedar)
+
+The dev server starts automatically and opens in your browser. Every time you open the Codespace, it pulls the latest code.
+
+### Option B: Local Setup (Clone and Run)
+
+**Prerequisites:** [Git](https://git-scm.com/downloads) and [Node.js v18+](https://nodejs.org/)
 
 1. Clone the repository:
    ```bash
@@ -19,15 +25,12 @@ A visual drag-and-drop interface for designing AI agent workflows, built with Re
    - **macOS**: Double-click `start.command` in Finder
    - **Windows**: Double-click `start.bat` in Explorer
 
-That's it. The launcher will:
-- Pull the latest updates from GitHub
-- Install any new dependencies
-- Start the development server
-- Open your browser to `http://localhost:5173`
+The launcher will pull the latest updates, install dependencies, and start the dev server at `http://localhost:5173`.
 
 ### Subsequent Runs
 
-Just double-click `start.command` (macOS) or `start.bat` (Windows) again. The launcher automatically pulls any updates before starting.
+- **Codespaces**: Just reopen your Codespace — it auto-updates.
+- **Local**: Double-click `start.command` / `start.bat` again. It auto-pulls before starting.
 
 ### Manual Start (Alternative)
 
